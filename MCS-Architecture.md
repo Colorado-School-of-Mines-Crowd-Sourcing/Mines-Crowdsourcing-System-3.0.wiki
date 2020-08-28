@@ -1,0 +1,1 @@
+MCS relies on a [software system architecture](https://github.com/Colorado-School-of-Mines-Crowd-Sourcing/Mines-Crowdsourcing-System-3.0/wiki/Software-Architecture) and a [payment system architecture](https://github.com/Colorado-School-of-Mines-Crowd-Sourcing/Mines-Crowdsourcing-System-3.0/wiki/Payment-System-Architecture).
