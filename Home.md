@@ -1,4 +1,4 @@
-![MCS Logo](images/logo.png)
+![](https://github.com/leochely/minesCrowdsourcing/wiki/images/logo.png)
 
 Welcome to the Mines Crowdsourcing System wiki!
 
