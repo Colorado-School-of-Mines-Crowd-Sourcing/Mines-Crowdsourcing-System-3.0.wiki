@@ -2,13 +2,13 @@
 
 The overall system architecture is fairly straightforward. Django is a Python-based web framework that handles the majority of the details of our system. Django will make calls to and receive data from our database. Uniquely, since the framework handles the direct queries, the database can be SQL-based or some other format custom to the client’s needs. Django also interacts with the webpage by creating the appropriate pages from templates and receiving requests sent from the page. Bootstrap, a mainstream HTML, CSS, and JavaScript library, contributes its own input into the raw pages originally created by Django resulting in an aesthetic, mobile-friendly website with multiple pages.
 
-![MCS Software Architecture](images/systemArch.png)
+![](https://github.com/leochely/minesCrowdsourcing/wiki/images/systemArch.png)
 
 ## Database Schema
 
 Since our website is a platform for users to create and complete tasks, our database contains two main entities: users and tasks. To remove redundancy in our tables, we have an additional helper entity that handles transactions. A user, who has the permission to be requester, can post many tasks. Thus, requester and task have a one-to-many relationship. To continue, one task can be completed by many participants. So, task and participant also have a one-to-many relationship. Lastly, each transaction has an associated user; thus they have a one-to-one relationship. 
 
-![Models relationships](images/models.png)
+![](https://github.com/leochely/minesCrowdsourcing/wiki/images/models.png)
 
 ## Task Life Stages
 
