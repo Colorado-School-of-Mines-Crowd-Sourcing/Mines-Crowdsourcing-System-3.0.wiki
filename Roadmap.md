@@ -1,4 +1,4 @@
-## [Releases](https://github.com/leochely/minesCrowdsourcing/releases)
+## [Releases](https://github.com/Colorado-School-of-Mines-Crowd-Sourcing/Mines-Crowdsourcing-System-3.0/releases)
 
 ## Spring 2020 (February 2020 - May 2020)
 * Robust searching
