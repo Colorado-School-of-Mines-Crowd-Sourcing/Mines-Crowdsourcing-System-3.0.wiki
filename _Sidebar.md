@@ -1,4 +1,4 @@
-![MCS Logo](images/logo.png)
+![](https://github.com/leochely/minesCrowdsourcing/wiki/images/logo.png)
 
 * [Home](minesCrowdsourcing/wiki/Home)
 * [Architecture](https://github.com/Colorado-School-of-Mines-Crowd-Sourcing/Mines-Crowdsourcing-System-3.0/wiki/MCS-Architecture)
