@@ -4,7 +4,7 @@ MCS fundamentally relies on a payment service in order to function.
 
 A general Crowdsourcing Servicing Fund is established with a unique index number. This index number never changes and is never associated with a particular grant or department account. If a requester creates a task, they first must authorize the total task’s payment amount to be transferred into the Crowdsourcing Servicing Fund before the task can be published. For example: The MIRROR lab wants to create a task where 200 people take a survey payable at $2/survey. The MIRROR lab must transfer $400 from their index fund to the Crowdsourcing Servicing Fund in order for the survey to “go live”. When students complete tasks and want to redeem their accumulated balance, the appropriate funds are guaranteed to be available in the Crowdsourcing Servicing Funds account because the researchers have already transferred the appropriate amount. 
 
-![Payment Architecture ](images/paymentArch.jpg)
+![](https://github.com/leochely/minesCrowdsourcing/wiki/images/paymentArch.jpg)
 
 ## Advantages 
 
