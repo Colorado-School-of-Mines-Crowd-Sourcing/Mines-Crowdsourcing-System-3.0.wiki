@@ -25,7 +25,7 @@ MCS project started as a field session project during the semester of Fall 2019.
 [<img src="https://avatars1.githubusercontent.com/u/42947538?s=460&v=4" width="48">](https://github.com/gMorshed)
 [<img src="https://avatars0.githubusercontent.com/u/42951553?s=60&v=4" width="48">](https://github.com/MatthewGoin)
 
-### Current team
+### Spring 2020
 
 [<img src="https://avatars0.githubusercontent.com/u/31514354?s=60&v=4" width="48">](https://github.com/leochely)
 [<img src="https://avatars2.githubusercontent.com/u/43767289?s=60&v=4" width="48">](https://github.com/Tyiuer)
